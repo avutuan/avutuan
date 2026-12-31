@@ -7,7 +7,7 @@ const WAVEFORM = 'waveform';
 const BLOCKS = [
   { id: 'intro', text: "I'm Tuan. I studied computer science at the University of Kansas (class of 2026), and I mostly build small web and iPhone apps, a few of them as jokes." },
   WAVEFORM,
-  { id: 'uvsa', title: 'UVSA Midwest', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258', text: "The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists." },
+  { id: 'uvsa', title: 'UVSA Midwest', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258', text: "The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists." },
   { id: 'uvsa-store', link: 'UVSA Midwest on the App Store', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258' },
   { id: 'soundboard', title: 'Soundboard', href: 'https://avutuan.github.io/soundboard.github.io/', text: "Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad." },
   { id: 'soundboard-code', link: 'Soundboard code', href: 'https://github.com/avutuan/soundboard.github.io' },
