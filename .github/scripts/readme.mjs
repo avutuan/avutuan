@@ -7,13 +7,17 @@ const WAVEFORM = 'waveform';
 const BLOCKS = [
   { id: 'intro', text: "I'm Tuan. I studied computer science at the University of Kansas (class of 2026), and I mostly build small web and iPhone apps, a few of them as jokes." },
   WAVEFORM,
+  { id: 'uvsa', title: 'UVSA Midwest', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258', text: "The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists." },
+  { id: 'uvsa-store', link: 'UVSA Midwest on the App Store', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258' },
   { id: 'soundboard', title: 'Soundboard', href: 'https://avutuan.github.io/soundboard.github.io/', text: "Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad." },
   { id: 'soundboard-code', link: 'Soundboard code', href: 'https://github.com/avutuan/soundboard.github.io' },
   { id: 'mobiletip', title: 'MobileTIP', href: 'https://github.com/avutuan/Mobile-Tech-Interview-Platform', text: "An iPhone app for LeetCode problems. If you haven't done the daily one by 5 PM, it reminds you." },
+  { id: 'foodly', title: 'Foodly', href: 'https://github.com/Chuck919/582-project', text: 'Finds deals at restaurants near you and puts them on a map. A group project.' },
+  { id: 'travel', title: 'Travel Planner', href: 'https://github.com/kauraraj/HackKU26', text: 'Turns TikTok travel videos into saved places and trip itineraries. Built with a team at HackKU 2026.' },
   { id: 'casino', title: '401k Casino', href: 'https://retirementcasino.vercel.app', text: 'Lets you gamble your fake retirement savings on blackjack, roulette and slots. A group project for a software engineering class.' },
   { id: 'casino-code', link: '401k Casino code', href: 'https://github.com/avutuan/581-project' },
   { id: 'brainrot', title: 'Brain Rot Language', href: 'https://github.com/avutuan/Brain-Rot-Language', text: 'A finite automaton that decides whether your sentence is valid brain rot. "the_sigma_mogged_the_rizzler" passes. Theory of computation final, with Raj Kaura and Kobe Jordan.' },
-  { id: 'more', text: 'Not public yet: Foodly (finds deals at local restaurants), a travel planner, and a portfolio site for a friend who takes photos.' },
+  { id: 'more', text: 'Not public yet: a portfolio site for a friend who takes photos.' },
   { id: 'languages', text: 'I write mostly Python, TypeScript and Swift, plus some C# and Angular.' },
   { id: 'linkedin', link: 'LinkedIn', href: 'https://linkedin.com/in/avutuan' },
 ];

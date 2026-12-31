@@ -4,11 +4,19 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/waveform-dark.svg"><img src="assets/waveform-light.svg" width="100%" alt="My GitHub contributions over the last four years, drawn as a waveform with one bar per week"></picture>
 
+<a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-dark.svg"><img src="assets/text/uvsa-light.svg" width="100%" alt="UVSA Midwest: The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists."></picture></a>
+
+<a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-store-dark.svg"><img src="assets/text/uvsa-store-light.svg" width="100%" alt="UVSA Midwest on the App Store"></picture></a>
+
 <a href="https://avutuan.github.io/soundboard.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-dark.svg"><img src="assets/text/soundboard-light.svg" width="100%" alt="Soundboard: Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad."></picture></a>
 
 <a href="https://github.com/avutuan/soundboard.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-code-dark.svg"><img src="assets/text/soundboard-code-light.svg" width="100%" alt="Soundboard code"></picture></a>
 
 <a href="https://github.com/avutuan/Mobile-Tech-Interview-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/mobiletip-dark.svg"><img src="assets/text/mobiletip-light.svg" width="100%" alt="MobileTIP: An iPhone app for LeetCode problems. If you haven't done the daily one by 5 PM, it reminds you."></picture></a>
+
+<a href="https://github.com/Chuck919/582-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/foodly-dark.svg"><img src="assets/text/foodly-light.svg" width="100%" alt="Foodly: Finds deals at restaurants near you and puts them on a map. A group project."></picture></a>
+
+<a href="https://github.com/kauraraj/HackKU26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/travel-dark.svg"><img src="assets/text/travel-light.svg" width="100%" alt="Travel Planner: Turns TikTok travel videos into saved places and trip itineraries. Built with a team at HackKU 2026."></picture></a>
 
 <a href="https://retirementcasino.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/casino-dark.svg"><img src="assets/text/casino-light.svg" width="100%" alt="401k Casino: Lets you gamble your fake retirement savings on blackjack, roulette and slots. A group project for a software engineering class."></picture></a>
 
@@ -16,7 +24,7 @@
 
 <a href="https://github.com/avutuan/Brain-Rot-Language"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/brainrot-dark.svg"><img src="assets/text/brainrot-light.svg" width="100%" alt="Brain Rot Language: A finite automaton that decides whether your sentence is valid brain rot. &quot;the_sigma_mogged_the_rizzler&quot; passes. Theory of computation final, with Raj Kaura and Kobe Jordan."></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/more-dark.svg"><img src="assets/text/more-light.svg" width="100%" alt="Not public yet: Foodly (finds deals at local restaurants), a travel planner, and a portfolio site for a friend who takes photos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/more-dark.svg"><img src="assets/text/more-light.svg" width="100%" alt="Not public yet: a portfolio site for a friend who takes photos."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/languages-dark.svg"><img src="assets/text/languages-light.svg" width="100%" alt="I write mostly Python, TypeScript and Swift, plus some C# and Angular."></picture>
 
