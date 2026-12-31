@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/intro-dark.svg"><img src="assets/text/intro-light.svg" width="100%" alt="I'm Tuan. I studied computer science at the University of Kansas (class of 2026), and I mostly build small web and iPhone apps, a few of them as jokes."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/waveform-dark.svg"><img src="assets/waveform-light.svg" width="100%" alt="My GitHub contributions over the last four years, drawn as a waveform with one bar per week"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/waveform-dark.svg"><img src="assets/waveform-light.svg" width="100%" alt="My GitHub contributions over the last four years, drawn as a waveform with one bar per week, above a table of how many of each type I have made"></picture>
 
 <a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-dark.svg"><img src="assets/text/uvsa-light.svg" width="100%" alt="UVSA Midwest App: The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers."></picture></a>
 
