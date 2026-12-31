@@ -4,9 +4,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/waveform-dark.svg"><img src="assets/waveform-light.svg" width="100%" alt="My GitHub contributions over the last four years, drawn as a waveform with one bar per week"></picture>
 
-<a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-dark.svg"><img src="assets/text/uvsa-light.svg" width="100%" alt="UVSA Midwest: The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists."></picture></a>
+<a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-dark.svg"><img src="assets/text/uvsa-light.svg" width="100%" alt="UVSA Midwest App: The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers."></picture></a>
 
 <a href="https://apps.apple.com/us/app/uvsa-midwest/id6477414258"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-store-dark.svg"><img src="assets/text/uvsa-store-light.svg" width="100%" alt="UVSA Midwest on the App Store"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/uvsa-admin-dark.svg"><img src="assets/text/uvsa-admin-light.svg" width="100%" alt="UVSA Midwest Admin Tool: A separate web app for running UVSA Midwest's events: setup, registrations and waitlists. I wrote most of it. The code is private."></picture>
 
 <a href="https://avutuan.github.io/soundboard.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-dark.svg"><img src="assets/text/soundboard-light.svg" width="100%" alt="Soundboard: Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad."></picture></a>
 

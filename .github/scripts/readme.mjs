@@ -7,8 +7,9 @@ const WAVEFORM = 'waveform';
 const BLOCKS = [
   { id: 'intro', text: "I'm Tuan. I studied computer science at the University of Kansas (class of 2026), and I mostly build small web and iPhone apps, a few of them as jokes." },
   WAVEFORM,
-  { id: 'uvsa', title: 'UVSA Midwest', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258', text: "The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers, and I wrote most of the admin tool that manages its events, registrations and waitlists." },
+  { id: 'uvsa', title: 'UVSA Midwest App', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258', text: "The iPhone and Android app for the Union of Vietnamese Student Associations of the Midwest, with 2,000 users. I'm one of its developers." },
   { id: 'uvsa-store', link: 'UVSA Midwest on the App Store', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258' },
+  { id: 'uvsa-admin', title: 'UVSA Midwest Admin Tool', text: "A separate web app for running UVSA Midwest's events: setup, registrations and waitlists. I wrote most of it. The code is private." },
   { id: 'soundboard', title: 'Soundboard', href: 'https://avutuan.github.io/soundboard.github.io/', text: "Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad." },
   { id: 'soundboard-code', link: 'Soundboard code', href: 'https://github.com/avutuan/soundboard.github.io' },
   { id: 'mobiletip', title: 'MobileTIP', href: 'https://github.com/avutuan/Mobile-Tech-Interview-Platform', text: "An iPhone app for LeetCode problems. If you haven't done the daily one by 5 PM, it reminds you." },
@@ -44,10 +45,10 @@ function wrap(text) {
   return lines;
 }
 
-function svg({ title, link, text }, theme) {
+function svg({ title, link, text, href }, theme) {
   const rows = [];
   let y = 0;
-  if (title) rows.push(`<text class="l" x="0" y="${(y += TITLE - 6)}" font-size="${TITLE}">${escape(title)}</text>`);
+  if (title) rows.push(`<text${href ? ' class="l"' : ''} x="0" y="${(y += TITLE - 6)}" font-size="${TITLE}">${escape(title)}</text>`);
   if (title) y += 6;
   if (link) rows.push(`<text class="l" x="0" y="${(y += SIZE)}">${escape(link)} &gt;</text>`);
   if (text) for (const line of wrap(text)) rows.push(`<text x="0" y="${(y += rows.length ? LINE : SIZE)}">${escape(line)}</text>`);
