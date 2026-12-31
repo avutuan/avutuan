@@ -1,9 +1,12 @@
-name: Update waveform
+name: Update README
 
 on:
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/scripts/**']
 
 permissions:
   contents: write
@@ -17,11 +20,12 @@ jobs:
       - run: node .github/scripts/waveform.mjs "$GITHUB_REPOSITORY_OWNER" assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node .github/scripts/readme.mjs
       - name: Commit if it changed
         run: |
-          git add assets
+          git add assets README.md
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update waveform'
+          git commit -m 'Update README images'
           git push

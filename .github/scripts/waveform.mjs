@@ -6,7 +6,7 @@ const [login, outDir] = process.argv.slice(2);
 const token = process.env.GITHUB_TOKEN;
 if (!login || !outDir || !token) throw new Error('Need a login, an output dir and GITHUB_TOKEN');
 
-// Doto Black, cut down to digits, lowercase letters, comma, space and "=". Other characters fall back to monospace.
+// Doto Black, cut down to basic ASCII. Other characters fall back to monospace.
 // Embedded because GitHub blocks SVG images from loading anything external.
 const FONT = await readFile(new URL('fonts/doto-subset.woff2', import.meta.url), 'base64');
 
