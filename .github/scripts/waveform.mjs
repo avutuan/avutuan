@@ -69,7 +69,7 @@ function svg({ bar, hit, text, line }) {
     const xOf = (year) => Math.max(0, ((Date.UTC(year, 0, 1) - start) / (WEEKS * 7 * DAY)) * W);
     // Skip a year whose label would run into the next one or off the edge.
     if (Math.min(xOf(y + 1), W) - xOf(y) < 40) continue;
-    years.push(`<text x="${xOf(y).toFixed(1)}" y="228">${y}</text><text class="n" x="${xOf(y).toFixed(1)}" y="252">${perYear.get(y) ?? 0}</text>`);
+    years.push(`<text x="${xOf(y).toFixed(1)}" y="228">${y}</text><text class="n" x="${xOf(y).toFixed(1)}" y="252">${(perYear.get(y) ?? 0).toLocaleString('en-US')}</text>`);
   }
   const totalText = total.toLocaleString('en-US');
   const since = Math.min(...activeYears);

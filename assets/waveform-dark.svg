@@ -224,5 +224,5 @@ text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9198a1
 <text x="0.0" y="228">2023</text><text class="n" x="0.0" y="252">81</text>
 <text x="206.5" y="228">2024</text><text class="n" x="206.5" y="252">311</text>
 <text x="417.7" y="228">2025</text><text class="n" x="417.7" y="252">490</text>
-<text x="628.3" y="228">2026</text><text class="n" x="628.3" y="252">1207</text>
+<text x="628.3" y="228">2026</text><text class="n" x="628.3" y="252">1,207</text>
 </svg>
