@@ -12,6 +12,8 @@
 
 <a href="https://avutuan.github.io/soundboard.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-dark.svg"><img src="assets/text/soundboard-light.svg" width="100%" alt="Soundboard: Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad."></picture></a>
 
+<a href="https://avutuan.github.io/soundboard.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-play-dark.svg"><img src="assets/text/soundboard-play-light.svg" width="100%" alt="Play the Soundboard"></picture></a>
+
 <a href="https://github.com/avutuan/soundboard.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/soundboard-code-dark.svg"><img src="assets/text/soundboard-code-light.svg" width="100%" alt="Soundboard code"></picture></a>
 
 <a href="https://github.com/avutuan/Mobile-Tech-Interview-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/mobiletip-dark.svg"><img src="assets/text/mobiletip-light.svg" width="100%" alt="MobileTIP: An iPhone app for LeetCode problems. If you haven't done the daily one by 5 PM, it reminds you."></picture></a>

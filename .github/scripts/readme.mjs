@@ -11,6 +11,7 @@ const BLOCKS = [
   { id: 'uvsa-store', link: 'UVSA Midwest on the App Store', href: 'https://apps.apple.com/us/app/uvsa-midwest/id6477414258' },
   { id: 'uvsa-admin', title: 'UVSA Midwest Admin Tool', text: "A separate web app for running UVSA Midwest's events: setup, registrations and waitlists. I wrote most of it. The code is private." },
   { id: 'soundboard', title: 'Soundboard', href: 'https://avutuan.github.io/soundboard.github.io/', text: "Plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad." },
+  { id: 'soundboard-play', link: 'Play the Soundboard', href: 'https://avutuan.github.io/soundboard.github.io/' },
   { id: 'soundboard-code', link: 'Soundboard code', href: 'https://github.com/avutuan/soundboard.github.io' },
   { id: 'mobiletip', title: 'MobileTIP', href: 'https://github.com/avutuan/Mobile-Tech-Interview-Platform', text: "An iPhone app for LeetCode problems. If you haven't done the daily one by 5 PM, it reminds you." },
   { id: 'foodly', title: 'Foodly', href: 'https://github.com/Chuck919/582-project', text: 'Finds deals at restaurants near you and puts them on a map. A group project.' },
