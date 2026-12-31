@@ -1,10 +1,14 @@
 // Draws the last four years of GitHub contributions as an audio waveform.
 // One bar per week. Includes private contributions if the profile shows them. Usage: GITHUB_TOKEN=... node waveform.mjs <login> <output dir>
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const [login, outDir] = process.argv.slice(2);
 const token = process.env.GITHUB_TOKEN;
 if (!login || !outDir || !token) throw new Error('Need a login, an output dir and GITHUB_TOKEN');
+
+// Doto Black, cut down to digits, lowercase letters, comma, space and "=". Other characters fall back to monospace.
+// Embedded because GitHub blocks SVG images from loading anything external.
+const FONT = await readFile(new URL('fonts/doto-subset.woff2', import.meta.url), 'base64');
 
 const DAY = 86_400_000;
 const WEEKS = 208;
@@ -75,10 +79,11 @@ function svg({ bar, hit, text, line }) {
   const since = Math.min(...activeYears);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${totalText} contributions since ${since}. The last four years are drawn as a waveform with one bar per week.">
 <style>
-text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:${text}}
+@font-face{font-family:Doto;font-weight:900;font-display:swap;src:url(data:font/woff2;base64,${FONT})}
+text{font:900 18px Doto,ui-monospace,Menlo,Consolas,monospace;fill:${text}}
 .b{fill:${bar};transform-box:fill-box;transform-origin:center;animation:hit ${LOOP_SECONDS}s linear infinite}
-.n{fill:${hit};font-weight:600}
-.big{font-size:32px}
+.n{fill:${hit}}
+.big{font-size:36px}
 .q{fill:${line}}
 .head{fill:${hit};animation:play ${LOOP_SECONDS}s linear infinite}
 @keyframes hit{0%{fill:${hit};transform:scaleY(1.12)}5%,100%{fill:${bar};transform:none}}
