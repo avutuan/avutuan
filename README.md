@@ -2,7 +2,7 @@ I'm Tuan. I studied computer science at the University of Kansas (class of 2026)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/waveform-dark.svg">
-  <img src="assets/waveform-light.svg" width="100%" alt="My GitHub contributions over the last four years, drawn as a waveform with one bar per two weeks">
+  <img src="assets/waveform-light.svg" width="100%" alt="My commits over the last four years, drawn as a waveform with one bar per week">
 </picture>
 
 **[Soundboard](https://avutuan.github.io/soundboard.github.io/)** plays meme sounds from your keyboard. You can record loops and share them as a link, or open a room so everyone's phone becomes a pad. ([code](https://github.com/avutuan/soundboard.github.io))
